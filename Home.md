@@ -1,5 +1,3 @@
-# Update-Checker
-
 ChobbyCode Update Checker is a free open source tool designed to make checking for updates easier. You can download the application in NuGet form or base DLL.
 
 ### Why use this

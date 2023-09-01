@@ -1,4 +1,4 @@
-### Setup
+## Setup
 
 Update-Checker requires its own function to run all the operations in. You can have as many of these functions as you want but they cannot be called the same thing for clear reasons.
 

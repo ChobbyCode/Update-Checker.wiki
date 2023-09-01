@@ -1,0 +1,17 @@
+**Wiki**
+
+- [Home](https://github.com/ChobbyCode/Update-Checker/wiki)
+- [Installation](https://github.com/ChobbyCode/Update-Checker/wiki/Installation)
+   - [NuGet Install](https://github.com/ChobbyCode/Update-Checker/wiki/Installation#nuget-install)
+   - [Manual Install With DLL](https://github.com/ChobbyCode/Update-Checker/wiki/Installation#manual-install-with-dll)
+      - [Other](https://github.com/ChobbyCode/Update-Checker/wiki/Installation#other)
+- [Setup](https://github.com/ChobbyCode/Update-Checker/wiki/Setup)
+   - [Setup](https://github.com/ChobbyCode/Update-Checker/wiki/Setup#setup)
+   - [Checking For Updates](https://github.com/ChobbyCode/Update-Checker/wiki/Setup#checking-for-updates)
+      - [All in one](https://github.com/ChobbyCode/Update-Checker/wiki/Setup#all-in-one)
+- [Documentation](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation)
+   - [OWNERNAME](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#ownername)
+   - [REPONAME](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#reponame)
+   - [LatestVersionTag();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#latestversiontag)
+   - [CheckForUpdates();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#checkforupdates)
+   - [GetVersionPart();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#getversionpart)

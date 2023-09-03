@@ -107,6 +107,10 @@ namespace Test {
 
 [You can read the full chill Documentation here.](https://github.com/ChobbyCode/Chill-Updater)
 
+Create a new branch in your Github repo. This branch has to be called "Download", in this download branch put the download files. WOW!!
+
+In the "Download" branch create a new file UC_config.json, this is the last thing we need to do to setup Chill.
+
 The basic JSON template is listed below:
 
 ```json

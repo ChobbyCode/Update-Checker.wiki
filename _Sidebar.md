@@ -15,3 +15,4 @@
    - [LatestVersionTag();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#latestversiontag)
    - [CheckForUpdates();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#checkforupdates)
    - [GetVersionPart();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#getversionpart)
+- [Chill](https://github.com/ChobbyCode/Update-Checker/wiki/Chill)

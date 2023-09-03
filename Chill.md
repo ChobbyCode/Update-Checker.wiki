@@ -4,7 +4,11 @@ To set UC up with [Chill Updater](https://github.com/ChobbyCode/Chill-Updater).
 
 2. Next create a new folder called Chill in your application
 
+![1](https://github.com/ChobbyCode/Update-Checker/blob/master/assets/github/ChillTutorial/Setup1.png)
+
 3. In the chill folder place the chill application with no sub folders
+
+![2](https://github.com/ChobbyCode/Update-Checker/blob/master/assets/github/ChillTutorial/Setup2.png)
 
 4. In the main directory (the one the Chill folder is in) create a new file called _config.json
 

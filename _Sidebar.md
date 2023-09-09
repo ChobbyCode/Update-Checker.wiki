@@ -16,3 +16,4 @@
    - [CheckForUpdates();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#checkforupdates)
    - [GetVersionPart();](https://github.com/ChobbyCode/Update-Checker/wiki/Documentation#getversionpart)
 - [Chill](https://github.com/ChobbyCode/Update-Checker/wiki/Chill)
+- [Service Release 2 For v0.3.0 Docs](https://github.com/ChobbyCode/Update-Checker/wiki/Service-Release-2-For-v0.3.0-Test)

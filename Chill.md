@@ -1,3 +1,9 @@
+# *Please Read*
+
+#### These instructions only work with Chill v0.1.0, later versions do not support this.
+
+# Guide
+
 To set UC up with [Chill Updater](https://github.com/ChobbyCode/Chill-Updater).
 
 1. First download the [latest version of Chill Updater](https://github.com/ChobbyCode/Chill-Updater/releases/tag/v0.1.0).
